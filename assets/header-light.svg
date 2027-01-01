@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 250" role="img"><title>Umidjon, full-stack developer</title>
+<rect x=".5" y=".5" width="839" height="249" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"><text x="40" y="112" font-size="56" font-weight="700" letter-spacing="-1" fill="#1f2328">Umidjon</text>
+<text x="42" y="152" font-size="23" font-weight="600" fill="#1a7f37">Full-stack developer</text>
+<text x="42" y="184" font-size="17" fill="#59636e">Web apps, Telegram bots and AI tools</text></g>
+<rect x="420" y="32" width="388" height="186" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#59636e" xml:space="preserve">
+<text x="442" y="66"><tspan fill="#cf222e">const</tspan> <tspan fill="#1f2328">stack</tspan> = {</text>
+<text x="462" y="94"><tspan fill="#0550ae">backend</tspan>: [<tspan fill="#0a3069">"Laravel"</tspan>, <tspan fill="#0a3069">"Fastify"</tspan>],</text>
+<text x="462" y="120"><tspan fill="#0550ae">frontend</tspan>: [<tspan fill="#0a3069">"React"</tspan>, <tspan fill="#0a3069">"TypeScript"</tspan>],</text>
+<text x="462" y="146"><tspan fill="#0550ae">bots</tspan>: [<tspan fill="#0a3069">"Python"</tspan>, <tspan fill="#0a3069">"Telegram"</tspan>],</text>
+<text x="462" y="172"><tspan fill="#0550ae">data</tspan>: [<tspan fill="#0a3069">"PostgreSQL"</tspan>, <tspan fill="#0a3069">"SQLite"</tspan>],</text>
+<text x="442" y="198">};</text></g></svg>
